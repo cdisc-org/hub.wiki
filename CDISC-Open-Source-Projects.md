@@ -10,7 +10,7 @@ _Under Construction_
 
 - [How to Contribute](https://github.com/cdisc-org/hub/wiki/How-to-contribute)
 - [Project Management]()
-- [Why we use GitHub and ZenHub]()
+- [Why we use GitHub and ZenHub](https://github.com/cdisc-org/hub/wiki/Why-we-use-GitHub-and-ZenHub)
 
 ## Plans ##
 _Under Construction_
