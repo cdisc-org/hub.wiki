@@ -8,7 +8,7 @@ _Under Construction_
 
 ## Methods
 
-- [How to Contribute]()
+- [How to Contribute](https://github.com/cdisc-org/hub/wiki/How-to-contribute)
 - [Project Management]()
 - [Why we use GitHub and ZenHub]()
 
