@@ -6,7 +6,7 @@ One of the mightiest qualities of GitHub/ZenHub is that administration is almost
 - Those who are not part of the CDISC organization can be added by a repository owner as an outside collaborator.
 And that is it.
 ## Free access to ZenHub
-We (CDISC) have an unlimited access to ZenHub licenses. Due to our commitment to open projects and our non-profit status, we have an arrangement with ZenHub that allows us to add and remove users any time we want in ZenHub.
+We (CDISC) have an unlimited access to ZenHub licenses. Due to our commitment to open projects and our non-profit status, we have an arrangement with ZenHub that allows us to add and remove users as needed in ZenHub.
 ## Rapid onboarding
 Because it is both free and simple to administer, onboarding new users is quick and easy.
 1) A ZenHub admin ensures the user has a license.
