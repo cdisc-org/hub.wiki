@@ -4,7 +4,7 @@ We have been working out over time how to run our projects on GitHub/ZenHub. One
 We can break up access levels for contributors into three broad categories.
 
 ### CDISC Employees and Contractors
-Right from the start and CDISC employee or contractor is typically added to our [organization at github](https://github.com/cdisc-org). This means that by default they will all have write access to our projects. Everyone at this level can work with GitHub in the manner that best suits them.
+A CDISC employee or contractor is typically added to our [organization at github](https://github.com/cdisc-org). This means that by default they will all have write access to our projects. Everyone at this level can work with GitHub in the manner that best suits them.
 
 1. They can work directly within the web browser and store files as they update them directly into the CDISC owned repository.
 2. They can clone any repo on their own machine or platform and push/pull updates as needed.
