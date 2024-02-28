@@ -2,13 +2,17 @@
 ## Administration (or a lack thereof)
 One of the mightiest qualities of GitHub/ZenHub is that administration is almost zero. Involvement in a project essentially requires only three steps:
 - A user goes to GitHub and creates an account (GitHub handles that administration).
-- GitHub accounts for CDISC employees and contractors are added to the CDISC GitHub organization. 
+- GitHub accounts for CDISC employees and contractors are added to the CDISC GitHub organization by submitting a support request to IT.
 - Those who are not part of the CDISC organization can be added by a repository owner as an outside collaborator.
 And that is it.
 ## Free access to ZenHub
-We (CDISC) have an unlimited access to ZenHub licenses. Due to our commitment to open projects and our non-profit status, we have an arrangement with ZenHub that allows us to add users any time we want to ZenHub.
+We (CDISC) have an unlimited access to ZenHub licenses. Due to our commitment to open projects and our non-profit status, we have an arrangement with ZenHub that allows us to add and remove users any time we want in ZenHub.
 ## Rapid onboarding
 Because it is both free and simple to administer, onboarding new users is quick and easy.
+1) A ZenHub admin ensures the user has a license.
+2) The user installs the [ZenHub browser extension](https://zenhub.com/extension).
+3) The user visits the repository and clicks on the new ZenHub tab.
+4) The user selects the workspace within which they will be participating (ask your Scrum Master or Product Owner which workspace to open).
 ## Global participation
 The world goes to GitHub for open source projects. By participating there, CDISC eases the path for those who want to participate with us. Anyone who knows how to use Git and GitHub will understand how to participate in our Open Source projects.
 
