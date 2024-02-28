@@ -1,4 +1,3 @@
-# Why are we using GitHub and ZenHub at CDISC?
 ## Administration (or a lack thereof)
 One of the mightiest qualities of GitHub/ZenHub is that administration is almost zero. Involvement in a project essentially requires only three steps:
 - A user goes to GitHub and creates an account (GitHub handles that administration).
