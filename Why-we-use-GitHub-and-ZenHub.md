@@ -1,6 +1,7 @@
 ## Administration (or a lack thereof)
 One of the mightiest qualities of GitHub/ZenHub is that administration is almost zero. Involvement in a project essentially requires only three steps:
 - A user goes to GitHub and creates an account (GitHub handles that administration).
+- If the user wants to use ZenHub, they will create that account on ZenHub and link their GitHub account to it.
 - GitHub accounts for CDISC employees and contractors are added to the CDISC GitHub organization by submitting a support request to IT.
 - Those who are not part of the CDISC organization can be added by a repository owner as an outside collaborator.
 
