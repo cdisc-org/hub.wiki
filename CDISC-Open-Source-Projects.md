@@ -1,1 +1,13 @@
-# Under Construction
+# Open Source at CDISC
+
+CDISC has committed to providing open access to our projects, both for others to consume and for others to contribute. This Wiki and repository will be the launching point learning about the projects, methods, and plans for CDISC's open source projects.
+
+## Projects
+
+_Under Construction_
+
+## Methods
+
+- [How to Contribute]()
+- [Project Management]()
+- [Why we use GitHub and ZenHub]()
