@@ -11,3 +11,6 @@ _Under Construction_
 - [How to Contribute]()
 - [Project Management]()
 - [Why we use GitHub and ZenHub]()
+
+## Plans ##
+_Under Construction_
