@@ -5,6 +5,7 @@ CDISC has committed to providing open access to our projects, both for others to
 ## Projects
 
 _Under Construction_
+Still to be edited
 
 ## Methods
 
@@ -12,5 +13,7 @@ _Under Construction_
 - [Project Management]()
 - [Why we use GitHub and ZenHub](https://github.com/cdisc-org/hub/wiki/Why-we-use-GitHub-and-ZenHub)
 
-## Plans ##
+## Plans
+
 _Under Construction_
+Still to be edited
