@@ -7,9 +7,9 @@ Authentication and Authorization are two topics that come up regularly when cons
 
 ## Authentication
 
-The process of authenticating the identity of a party or user that claims to own that identity. There are many ways to authenticate but each authenticator has its own rules and scope.  
+Authentication is the process of authenticating the identity of a party or user that claims to own that identity. There are many ways to authenticate but each authenticator has its own rules and scope.  
 
-For GitHub and ZenHub, both platforms have a role in authentication. Each developer will want to create accounts on both platforms.
+For GitHub and ZenHub, both platforms have a role in authentication. Each developer will want to create an account on GitHub. Additionally, if the developer is working as the member of a Scrum team, they will want to create an account on ZenHub and link that account back to their GitHub account.
 
 ### GitHub Authentication
 
