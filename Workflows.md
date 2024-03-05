@@ -30,7 +30,7 @@ In either case the workflow will look something like this:
 6) Iterate over any reviews, updates or fixes as requested, and re-submitting for review.
 7) Assuming that the CDISC team approves the PR through its review process, they will then merge the branch into the CDISC repository.
 
-### Non-text (non-source-code, or binary) developers
+## Non-text (non-source-code, or binary) developers
 
 It is sometimes the case that development is not happening in source code. Some examples might be:
 
@@ -40,10 +40,12 @@ It is sometimes the case that development is not happening in source code. Some 
 - Video
 - Branding assets
 
-Git's and GitHub's history are as platforms for managing source code, primarily. Many tools and abilities have been developed specifically for managing code changes. For instance, github and git both have tools for helping merge code changes easily and safely.
+Git's and GitHub's history are as platforms for managing source code, primarily. Many tools and abilities have been developed specifically for this purpose. For instance, github and git both have tools for helping merge code changes easily and safely.
 
 However, non-text files are not so easily supported. Changes aren't as easily described and merged. Also, not all developers necssarily feel comfortable working with the plethora of developer tools built into Git and GitHub. Therefore, we will suggest here some possible alternative workflows for contributing to open source projects at CDISC.
 
 ### GitHub Desktop
 
 For non-coder contributors new to working in GitHub, the [GitHub Desktop](https://desktop.github.com/) can be a non-intimidating way to submit contributions to a CDISC open source project.
+
+1) Download the [GitHub Desktop](https://desktop.github.com/)
