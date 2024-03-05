@@ -17,14 +17,7 @@ We (CDISC) have an unlimited access to ZenHub licenses. Due to our commitment to
 
 ## Rapid onboarding onto Scrum Teams
 
-Because it is both free and simple to administer, onboarding new users is quick and easy.
-
-1) The user signs up for GitHub and ZenHub accounts. The user can use an existing GitHub account if they wish.
-2) The user requests that CDISC IT will add their GitHub account to our GitHub organization (cdisc-org). IT will validate the request and add them to the organization.
-3) A ZenHub admin will receive a request to add the new account to our ZenHub licenses. If it is a valid request the account will receive a license as part of our ZenHub organization.
-4) The user installs the [ZenHub browser extension](https://zenhub.com/extension).
-5) The user visits the repository and clicks on the new ZenHub tab.
-6) The user selects the workspace within which they will be participating (ask your Scrum Master or Product Owner which workspace to open).
+Because it is both free and simple to administer, onboarding new users is [quick and easy](Support#joining-cdiscs-teams-at-github-and-zenhub).
 
 ## Global participation
 
