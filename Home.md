@@ -10,7 +10,7 @@ Still to be edited
 ## Methods
 
 - [How to Contribute](https://github.com/cdisc-org/hub/wiki/How-to-contribute)
-- [Project Management]()
+- [Project Management](https://github.com/cdisc-org/hub/wiki/Project-Management)
 - [Why we use GitHub and ZenHub](https://github.com/cdisc-org/hub/wiki/Why-we-use-GitHub-and-ZenHub)
 
 ## Plans
