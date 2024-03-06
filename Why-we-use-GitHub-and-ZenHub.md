@@ -29,10 +29,10 @@ This is the most compelling reason why we want to be on GitHub rather than any o
 
 With GitHub and open repositories we have the option for completely free organic traffic discovering our open source projects.
 
-## Rapid results (minimal configuration)
+## Rapid results
 
 Minimal configuration is needed to get a new ZenHub or GitHub project underway. If someone wanted to they could accept all defaults and just start building the project. Changes to any process are easily rolled in over the lifetime of a project as a team decides they want to do things differently.
 
-## Different strokes for different folks
+## Customization
 
 Because configuration is so simple, each team has an opportunity to work in the manner that fits them best.  The CORE team uses ZenHub builtin capabilities like Sprints, Epics, etc. The DDF team uses Feature labels and Sprint labels, basically labels everywhere (they LOVE labels). Both teams are right.
