@@ -22,13 +22,12 @@ External developers are those who want to contribute to one of the CDISC open so
 
 In either case the workflow will look something like this:
 
-1) The developer will first become comfortable with the platform. If the dev is certain about their involvement, they will li likely want to fork the CDISC repository and create their own repository for development.
+1) The developer will first become comfortable with the platform. If the dev is certain about their involvement, they will likely want to fork the CDISC repository and create their own repository for development.
 2) In their own repository, create a branch to represent and hold any future changes they want to submit.
-3) Create a draft PR back to the CDISC repository for containing any future discussions about the feature or change they will want to submit for consideration.
-4) Use the PR as the central location for any discussions about the upcoming submission. Notice that this is different from how the CDISC team is managing their [internal PRs](#internal-sw-dev).
-5) Once coding in that branch is complete, submit a review request.
-6) Iterate over any reviews, updates or fixes as requested, and re-submitting for review.
-7) Assuming that the CDISC team approves the PR through its review process, they will then merge the branch into the CDISC repository.
+3) Create a draft PR back to the CDISC repository. This PR will be the central location for any discussions about the feature or change they will want to submit for consideration. Notice that this is different from how the CDISC team is managing their [internal PRs](#internal-sw-dev).
+4) Once coding in that branch is complete, submit a review request tied to the PR.
+5) Iterate over any reviews, updates or fixes as requested, and re-submitting for review.
+6) Assuming that the CDISC team approves the PR through its review process, they will then merge the branch into the CDISC repository.
 
 ## Non-text (non-source-code, or binary) developers
 
