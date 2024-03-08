@@ -1,6 +1,6 @@
 # Open Source at CDISC
 
-CDISC has committed to providing open access to our projects, both for others to consume and for others to contribute. This Wiki and repository will be the launching point learning about the projects, methods, and plans for CDISC's open source projects.
+CDISC has committed to providing open access to our projects, both for others to consume and for others to contribute. This Wiki and repository will be the launching point for discovering current projects, how-to articles, and plans for CDISC's future open source projects.
 
 ## Projects
 
@@ -36,7 +36,7 @@ The [Rules Editor](https://github.com/cdisc-org/conformance-rules-editor) projec
 - Test the rule against test data
 - Publish the rule
 
-## Methods
+## How-To Articles
 
 - [How to Contribute](https://github.com/cdisc-org/hub/wiki/How-to-contribute)
 - [Project Management](https://github.com/cdisc-org/hub/wiki/Project-Management)
