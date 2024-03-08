@@ -12,8 +12,8 @@ A CDISC employee or contractor will want to [join the CDISC GitHub organization]
 
 ### Non-CDISC, but highly involved, volunteers
 
-For these people, the repository owner/admin can give them "outside collaborator" status on the repo and they can then work within the CDISC repo or their own cloned repos, [just as a CDISC employee would](workflows#internal-sw-dev).
+For these people, the repository owner/admin can give them [outside collaborator](support#outside-collaborators) status on the repo. They can then work within the CDISC repo or their own cloned repos, [just as a CDISC employee would](workflows#internal-sw-dev).
 
 ### Volunteers wanting to contribute on their own
 
-These people will find GitHub issues they want to resolve, or they may have their own ideas they will want to conribute. Their are [workflows](workflows#external-sw-dev) specific to external developers they can use.
+These people will find GitHub issues they want to resolve, or they may have their own ideas they will want to conribute. There are [workflows](workflows#external-sw-dev) specific to external developers they can use.
