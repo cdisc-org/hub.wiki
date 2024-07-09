@@ -1,5 +1,3 @@
-# Intro
-
 ## How to include those wishing to participate
 
 We have been working out over time how to run our projects on GitHub/ZenHub. One of our early desires was to have a meritocracy based system for allowing access to our projects.  Essentially, that means that those with the most involvement and the most investment in our projects will have the most access.
