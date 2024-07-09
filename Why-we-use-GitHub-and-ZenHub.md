@@ -1,5 +1,3 @@
-# Why we use GitHub and ZenHub
-
 ## Administration (or a lack thereof)
 
 One of the mightiest qualities of GitHub/ZenHub is that administration is almost zero. Involvement in a project essentially requires only three steps:
