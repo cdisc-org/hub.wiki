@@ -1,6 +1,8 @@
-# Forming the CoP for GitHub and ZenHub
+# GitHub and ZenHub at CDISC
 
-## [Intro](https://github.com/cdisc-org/hub/wiki/intro)
-## [Forming](https://github.com/cdisc-org/hub/wiki/Forming)
-## [Purpose](https://github.com/cdisc-org/hub/wiki/Purpose)
-## [Contributions](https://github.com/cdisc-org/hub/wiki/contributions)
+## Forming the CoP for GitHub and ZenHub
+
+### [Intro](https://github.com/cdisc-org/hub/wiki/intro)
+### [Forming](https://github.com/cdisc-org/hub/wiki/Forming)
+### [Purpose](https://github.com/cdisc-org/hub/wiki/Purpose)
+### [Contributions](https://github.com/cdisc-org/hub/wiki/contributions)
