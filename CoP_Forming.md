@@ -25,7 +25,6 @@
 
 ## Additional Tips
 
-1. Start small
-   Don't try to build a large community from scratch.
-1. Be flexible. We may need to adjust the schedule, agenda, and communication platform.
+1. Start small: Don't try to build a large community from scratch.
+1. Be flexible: We may need to adjust the schedule, agenda, and communication platform.
 1. Have fun: A CoP should be a place where people can learn, grow, and have fun. Make sure to create an environment that is both enjoyable and productive.
