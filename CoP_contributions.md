@@ -1,6 +1,6 @@
 # Contributing
 
-Members of the GitHub and ZenHub Community of Practice (CoP) can contribute in various ways, catering to different interests, skill levels, and time commitments:
+Members of the GitHub and ZenHub Community of Practice (CoP) can contribute in various ways, catering to different interests, skill levels, and time availability/commitments:
 
 ## Knowledge Sharing
 
