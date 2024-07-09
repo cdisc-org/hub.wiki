@@ -11,3 +11,4 @@
   - [Forming](https://github.com/cdisc-org/hub/wiki/CoP_Forming)
   - [Purpose](https://github.com/cdisc-org/hub/wiki/CoP_Purpose)
   - [Contributions](https://github.com/cdisc-org/hub/wiki/CoP_contributions)
+## [Current Open Source Projects](https://github.com/cdisc-org/hub/wiki/Projects)
