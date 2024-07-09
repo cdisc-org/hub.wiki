@@ -12,16 +12,16 @@
     - Who will need to start using it soon?
 
 1. Create a communication platform
-   We need a place where members can communicate with each other, share ideas, and collaborate on projects. Some possible ideas:
-   - Slack
-   - Discord
-   - GitHub discussions
+   - We need a place where members can communicate with each other, share ideas, and collaborate on projects. Some possible ideas:
+     - Slack
+     - Discord
+     - GitHub discussions
 
 1. Meetings (or lack thereof)
-   How will events be organized for members of the CoP? Embracing the work ethos around GitHub and Scrum, we do not want to demand meeting time. So how will members of the CoP get together when they need it? Who organizes this?
+   - How will events be organized for members of the CoP? Embracing the work ethos around GitHub and Scrum, we do not want to demand meeting time. So how will members of the CoP get together when they need it? Who organizes this?
 
 1. Encourage participation and collaboration
-   For a successful CoP, we need participation from its members. We will want to recognize participation, encourage members to write articles.
+   - For a successful CoP, we need participation from its members. We will want to recognize participation, encourage members to write articles.
 
 ## Additional Tips
 
