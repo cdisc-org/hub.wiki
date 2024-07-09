@@ -1,7 +1,4 @@
-# Intro
-
 _**Under Construction**_
-
 ---
 Authentication and Authorization are two topics that come up regularly when considering security and access control.
 
