@@ -3,8 +3,8 @@
 ## First Steps
 
 1. Define the purpose and goals of the CoP
-    - Achievements
-    - Needs
+  - Achievements
+  - Needs
 
 1. Identify potential members:
     - Who would benefit from being part of this community?
