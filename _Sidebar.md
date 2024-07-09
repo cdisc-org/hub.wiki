@@ -1,5 +1,4 @@
 # GitHub and ZenHub at CDISC
-***
 ## Using GitHub and ZenHub
 ###
 ***
