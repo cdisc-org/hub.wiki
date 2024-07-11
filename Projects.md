@@ -1,4 +1,4 @@
-[This section is still being developed. If you are part of a GitHub open source project at CDISC please let us know so that we can add your project to the list.]
+[_This section is still being developed. If you are part of a GitHub open source project at CDISC please let us know so that we can add your project to the list._]
 
 Take note that this list is not a mirror of [COSA](https://www.cdisc.org/cosa), a registry of open-source projects implementing CDISC standards, projects not necessarily part of CDISC.
 
