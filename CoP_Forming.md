@@ -8,8 +8,17 @@
 
 1. Identify potential members:
     - Who would benefit from being part of this community?
+      - People who are new to GitHub and ZenHub and want to learn the basics.
+      - People who are already using these tools but want to learn more advanced techniques.
+      - People who are working on projects that could benefit from using GitHub and ZenHub.
     - Who is already using GitHub and ZenHub?
+      - DDF
+      - CORE (Engine, Rule Editor, etc)
+      - ARS
+      - ?
     - Who will need to start using it soon?
+      - (? Projects ?)
+
 
 1. Create a communication platform
    - We need a place where members can communicate with each other, share ideas, and collaborate on projects. Some possible ideas:
