@@ -4,6 +4,7 @@
 We had  a meeting with several people who have had success using GitHub and ZenHub. Here are the notes from that discussion.
 
 ## Attendees
+
 - Charles Shadle
 - Anthony Chow
 - Sam Johnson
