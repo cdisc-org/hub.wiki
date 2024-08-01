@@ -9,12 +9,20 @@
 - [Project Management](https://github.com/cdisc-org/hub/wiki/Project-Management)
 - [Authentication and Authorization](https://github.com/cdisc-org/hub/wiki/Authentication-and-Authorization-with-Github-ZenHub)
 
-## Forming the CoP for GitHub and ZenHub
+## The GitHub and ZenHub Community of Practice (CoP)
 
+###  Building the CoP from Scratch
 - [Intro](https://github.com/cdisc-org/hub/wiki/CoP_intro)
 - [Forming](https://github.com/cdisc-org/hub/wiki/CoP_Forming)
 - [Open Discussion](https://github.com/cdisc-org/hub/wiki/Open-Discussion)
 - [Purpose](https://github.com/cdisc-org/hub/wiki/CoP_Purpose)
 - [Contributions](https://github.com/cdisc-org/hub/wiki/CoP_contributions)
+
+### Training options for GitHub and ZenHub
+
+### Recommendations for new projects in GitHub
+
+### Recommendations for new projects using ZenHub
+
 
 ## [Current Open Source Projects](https://github.com/cdisc-org/hub/wiki/Projects)
