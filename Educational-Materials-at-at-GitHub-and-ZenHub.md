@@ -1,5 +1,7 @@
 # Intro
-The training materials available at [ZenHub](https://zenhub.com/getting-started) are a great place to turn to learn the tools for ZenHub. If you want to learn how other people are using ZenHub, use Google! You'll find videos and articles all around the web.
+Getting started with a new set of tools can be intimidating. Take a breath and dive in. But where to start?
+
+The training materials available at [ZenHub](https://zenhub.com/getting-started) are a great place to turn to learn the features of ZenHub. If you want to learn how other people are using ZenHub, use Google! You'll find videos and articles all around the web.
 
 Similarly, GitHub has its own set of very thorough [training documents](https://docs.github.com/en).
 
