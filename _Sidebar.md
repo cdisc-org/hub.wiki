@@ -19,7 +19,8 @@
 - [Contributions](https://github.com/cdisc-org/hub/wiki/CoP_contributions)
 
 ### Training options for GitHub and ZenHub
-
+- [Get started](https://github.com/cdisc-org/hub/wiki/Educational-Materials-at-at-GitHub-and-ZenHub).
+- [Tips](https://github.com/cdisc-org/hub/wiki/Scrum-and-ZenHub) for using ZenHub on a Scrum project.
 ### Recommendations for new projects in GitHub
 
 ### Recommendations for new projects using ZenHub
