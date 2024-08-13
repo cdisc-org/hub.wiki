@@ -1,5 +1,4 @@
-
-### Labels or Bulti-In Tools?
+# Intro
 
 Some teams have elected to use labels in place of using some of the built-in tools within GitHub and ZenHub. You will want to explore these and decide what work for your team.
 
@@ -9,7 +8,7 @@ Why not use labels? ZenHub has some organization and reporting capabilities tied
 
 Here are some examples comparing labels vs built-ins:
 
-#### Epics
+## Epics
 
 ZenHub has an Epic facility that is built into the tool. Epics can be linked into the ZenHub Roadmap and you can show your plans for those Epics. The Epics are also rendered onto the PBI cards you see on the board. There is a facility for filtering the cards on the board based on Epics.
 
@@ -19,7 +18,7 @@ Some teams will use labels instead.  For instance, the DDF team uses the "Featur
 
 The downside is that you can't take advantage of reporting capabilities built into ZenHub and you'll want to communicate progress in your own way.
 
-#### Releases
+## Releases
 
 ZenHub has a Release capability built into the tool. Each Epic and PBI can be included within a Release. The Roadmap feature built into ZenHub can illuminate your planning around Releases within the Roadmap.
 

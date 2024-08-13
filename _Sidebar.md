@@ -24,6 +24,7 @@
 - [Get started](Educational-Materials-at-at-GitHub-and-ZenHub).
 
 #### Tips from the CoP
+
 - [Labels or Built In?](Labels-or-Built-In-Tools)
 - [Tips](Scrum-and-ZenHub) for using ZenHub on a Scrum project.
 - [Using Kanban](Kanban-and-ZenHub) with ZenHub.

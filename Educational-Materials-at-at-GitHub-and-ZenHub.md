@@ -21,4 +21,3 @@ The best teacher on your project will be time and experience. Use all the educat
 Lastly, spend time talking to those within the GitHub/ZenHub CoP. Ask questions. Browse this wiki. Experiment! If you're using Scrum take time during the Retrospective to discuss what you're learning about the tools.
 
 Keep coming back to check this wiki. We want it to grow with the influence of the CoP members. Therefore, please come back and write a page for the Wiki explaining what you've learned about using GitHub and ZenHub. We are all in this together!
-
