@@ -11,14 +11,6 @@
 
 ## The GitHub and ZenHub Community of Practice (CoP)
 
-### Building the CoP from Scratch
-
-- [Intro](CoP_intro)
-- [Forming](CoP_Forming)
-- [Open Discussion](Open-Discussion)
-- [Purpose](CoP_Purpose)
-- [Contributions](CoP_contributions)
-
 ### Training options for GitHub and ZenHub
 
 - [Get started](Educational-Materials-at-at-GitHub-and-ZenHub).
@@ -28,10 +20,6 @@
 - [Labels or Built In?](Labels-or-Built-In-Tools)
 - [Tips](Scrum-and-ZenHub) for using ZenHub on a Scrum project.
 - [Using Kanban](Kanban-and-ZenHub) with ZenHub.
-
-### Recommendations for new projects in GitHub
-
-### Recommendations for new projects using ZenHub
 
 ## Open Source Projects at CDISC
 
@@ -46,3 +34,15 @@
 - [Scrum or Kanban](Project-Management)
 - [Workspace Creation](Workspace-Creation)
 - [Managing Issues](Managing-Issues)
+
+---
+
+### Building the CoP from Scratch
+
+Below are some links to information describing the CoP and how we are getting it started.
+
+- [Intro](CoP_intro)
+- [Forming](CoP_Forming)
+- [Open Discussion](Open-Discussion)
+- [Purpose](CoP_Purpose)
+- [Contributions](CoP_contributions)
