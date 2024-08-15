@@ -33,4 +33,8 @@
 
 ### Recommendations for new projects using ZenHub
 
-## [Current Open Source Projects](Projects)
+## Open Source Projects at CDISC
+
+### [Current Open Source Projects](Projects)
+
+### [Projects](Migrating) that are currently being migrated to GitHub and/or ZenHub
