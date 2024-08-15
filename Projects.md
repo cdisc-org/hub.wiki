@@ -1,4 +1,6 @@
-[_This section is still being developed. If you are part of a GitHub open source project at CDISC please let us know so that we can add your project to the list._]
+# Intro
+
+Here you will find a current list of projects that are using GitHub and/or ZenHub for hosting their deliverables and process management.
 
 Take note that this list is not a mirror of [COSA](https://www.cdisc.org/cosa), a registry of open-source projects implementing CDISC standards, projects not necessarily part of CDISC.
 
@@ -25,7 +27,7 @@ The main purpose of [DDF](https://github.com/cdisc-org/DDF-RA) is to create the 
 
 The [Rules Editor](https://github.com/cdisc-org/conformance-rules-editor) project delivers an easy to use rule editor where data scientists can
 
-* Author conformance rules in YAML
-* Check the rule against the Conformance Rule Schema standard
-* Test the rule against test data
-* Publish the rule
+- Author conformance rules in YAML
+- Check the rule against the Conformance Rule Schema standard
+- Test the rule against test data
+- Publish the rule
