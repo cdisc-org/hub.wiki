@@ -35,6 +35,14 @@
 
 ## Open Source Projects at CDISC
 
-### [Current Open Source Projects](Projects)
+- [Current Open Source Projects](Projects)
+- [Projects](Migrating) that are currently being migrated to GitHub and/or ZenHub
 
-### [Projects](Migrating) that are currently being migrated to GitHub and/or ZenHub
+## Onboarding Questions
+
+- [Licensing](Licensing)
+- [Backups](Backups)
+- [Documentation](Documentation)
+- [Scrum or Kanban](Project-Management)
+- [Workspace Creation](Workspace-Creation)
+- [Managing Issues](Managing-Issues)
