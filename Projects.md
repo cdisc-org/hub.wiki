@@ -31,3 +31,19 @@ The [Rules Editor](https://github.com/cdisc-org/conformance-rules-editor) projec
 - Check the rule against the Conformance Rule Schema standard
 - Test the rule against test data
 - Publish the rule
+
+## Conceptual and Operational Standards Metadata Services (COSMoS) 
+
+Iterative approach to creating biomedical concepts and representing them in the Foundational Standards as dataset specializations with Value Level Metadata definitions. Biomedical Concepts fill gaps in the current standards by adding semantics, variable relationships, and the detailed metadata needed to generate CRFs or Define-XML. 
+
+CDISC Biomedical Concepts (BCs) include a two-layered approach. 
+
+* Conceptual/abstract layer that provides standards-agnostic, unambiguous semantic definition largely based on NCIt concepts. 
+
+* An implementation layer consisting of SDTM Dataset Specializations provides value level definition that facilitates metadata-driven automation. 
+
+## Dataset-JSON v1.1 
+
+Dataset-JSON is a data exchange standard for sharing tabular data using JSON. It is designed to meet a wide range of data exchange scenarios, including regulatory submissions and API-based data exchange. Each Dataset-JSON dataset can optionally reference a Define-XML file containing detailed information about the metadata. One aim of Dataset-JSON is to address as many of the relevant requirements in the PHUSE 2017 Transport for the Next Generation paper as possible, including the efficient use of storage space. 
+
+ 
