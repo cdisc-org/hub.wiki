@@ -2,7 +2,7 @@
 
 The Workspace in ZenHub is where all of your issues will be managed. If you are using Scrum, then the issues are also the PBIs that are managed in your backlog. In order to help you understand what the Workspace is for, this document is broken up into the various uses of the Workspace.
 
->Note: You will find several links in this document referring to the official ZenHub or GitHub documentation about their features. Be careful to read that documentation with a discerning eye. Their ideas for managing projects may well go beyond the scope of a small NPO like CDISC. Still, it is helpful to understand their original intent.
+>Note: You will find several links in this document referring to the official ZenHub or GitHub documentation about their features. Be careful to read that documentation with a discerning eye. Their ideas for managing projects may well go beyond the scope of a small NPO like CDISC. Still, it can be helpful to understand their original intent.
 
 ## Creating a workspace
 
