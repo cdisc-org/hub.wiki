@@ -36,7 +36,7 @@ Below you'll find some of the most common pipelines (statuses) that have been us
 Some pipelines are included in the boards for some teams that don't always show up in other teams. Below you'll find a list of these and their definitions.
 
 - Non-scrum team: this pipeline is being used by the core team to indicate issues that have been taken up by non-team members. Some volunteer might have presented a draft pull request or PR, and so the team takes the issue out of the product backlog and puts it in this pipeline. Or it may be that a contractor or some other CDISC person who is not part of the team is working on it.
-- ready for review: it might be the case that you need this extra pipeline in order to help manage issues that have been completed but can't be reviewed right away. It may be because a non-scrum team member has submitted a request for review.
+- Ready for Review: it might be the case that you need this extra pipeline in order to help manage issues that have been completed but can't be reviewed right away. It may be because a non-scrum team member has submitted a request for review.
 
 Whether your workflow is using scrum or some other mechanism you may well want to develop your own pipelines or statuses.
 
