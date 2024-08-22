@@ -22,13 +22,13 @@ The [Workspace](https://help.ZenHub.com/support/solutions/43000365193) defines h
 
 Below you'll find some of the most common pipelines (statuses) that have been used, and their definition.
 
-- New: There is almost always a New pipeline. When an issue is first created within GitHub it appears in the New ZenHub pipeline. If an external individual (not on your team) creates an issue for a repository, this is where that issue will appear. If an issue begins life in ZenHub issues don't always have to start in the new pipeline. For instance, it is possible to create a new issue in a product backlog pipeline. But by default new issues show up in the New pipeline.
-- Icebox: This is a pipeline where an issue can be placed because it is still in an uncertain state. Typically the product owner has not decided whether or not to include it in the work of the team.
-- Product Backlog: in scrum particularly, the product owner will store issues in the product backlog once he or she determines they have value for the product. The product owner will want to keep these in priority order and make sure at least two or three sprints worth are ready to be worked on by the development team.
-- Sprint backlog: in a scrum-based project the Sprint is the heartbeat of development. At the beginning of every Sprint work is planned. PBIs that are selected from the top of the product backlog are put into the Sprint backlog by the development team.
+- New: There is almost always a New pipeline. When an issue is first created within GitHub it appears in the New ZenHub pipeline. If an external individual (not on your team) creates an issue for a repository, this is where that issue will appear. Issues can be created in ZenHub in a pipeline other than New by clicking on the + icon at the top of the pipeline. A typical use case would be creating a New issue directly in the Product backlog pipeline. By default new issues show up in the New pipeline.
+- Icebox: This is a pipeline where an issue is placed when it is still in an uncertain state. Typically the product owner has not decided whether or not to include it in the work of the team.
+- Product Backlog: in scrum particularly, the product owner will store issues in the product backlog once he or she determines they have value for the product. The product owner will want to keep these in priority order (highest priority at the top) and make sure at least two or three sprints worth are ready to be worked on by the development team.
+- Sprint backlog: in a scrum-based project the Sprint is the heartbeat of development. Work for the Sprint is planned at the beginning of every Sprint. PBIs that are selected from the top of the product backlog are put into the Sprint backlog by the development team.
 - In Progress: as a developer begins working on an issue or PBI it is moved into the pipeline called In Progress.
 - Review: when an issue or PBI needs to be reviewed by another team member it is typically moved into this column or pipeline.
-- done: once an issue or PBI is complete, or in the case of scrum has passed the definition of done, it is moved to the done pipeline and work ceases on that item.
+- Done: once an issue or PBI is complete, or in the case of scrum has passed the definition of done, it is moved to the done pipeline and work ceases on that item.
 - Closed: an issue or PBI can be moved into this pipeline by several means. If the issue is part of a release, often the workflow for the team says that it moves from Done to Closed. An issue or PBI can also move into this pipeline by being closed as unplanned or as a duplicate. In these cases the issue might have never been part of a product backlog or any other pipeline.
 
 ### Less Common Pipelines
