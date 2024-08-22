@@ -10,7 +10,7 @@ A workspace can be created within the ZenHub tab that is available once you've i
 
 ## Status
 
-The [Workspace](https://help.ZenHub.com/support/solutions/43000365193) defines how you will apply a status to an issue (New, Closed, In Progress, etc). Any given status will be reflected in the [Workspace Board](https://help.ZenHub.com/support/solutions/articles/43000497278-getting-started-with-the-ZenHub-board) as separate Pipelines (columns on the board). For instance there will be a New pipeline, a Closed Pipeline, and in the simplest case, an In Progress case and not much more. If you use Scrum, there will be a Product Backlog Pipeline and a Sprint Backlog pipeline. When you first create a ZenHub workspace, you will get a default set of Pipelines.
+The [Workspace](https://help.ZenHub.com/support/solutions/43000365193) defines how you will apply a status to an issue (New, Closed, In Progress, etc). Any given status will be reflected in the [Workspace Board](https://help.ZenHub.com/support/solutions/articles/43000497278-getting-started-with-the-ZenHub-board) as separate Pipelines (columns on the board). For instance there will be a New pipeline, a Closed Pipeline, and in the simplest case, an In Progress pipeline and not much more. If you use Scrum, there will be a Product Backlog Pipeline and a Sprint Backlog pipeline. When you first create a ZenHub workspace, you will get a default set of Pipelines.
 
 > Note: Issues on ZenHub can start as GitHub issues or as ZenHub-only issues. The difference between the two is important. GitHub issues can only be worked by someone having an account on GitHub. ZenHub-only issues start at ZenHub and cannot be seen within the GitHub issue list.
 >
