@@ -37,8 +37,8 @@
 
 ## Product Owner Experience
 
-- [DDF - Dave Iberson-Hurst](DDFPO)
-- [CORE - Nick De Donder](COREPO)
+- [DDF - Dave Iberson-Hurst](DDF-Product-Owner)
+- [CORE - Nick De Donder](CORE-Product-Owner)
 
 ---
 
