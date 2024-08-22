@@ -35,6 +35,11 @@
 - [Workspace Creation](Workspace-Creation)
 - [Managing Issues](Managing-Issues)
 
+## Product Owner Experience
+
+- [DDF - Dave Iberson-Hurst](DDFPO)
+- [CORE - Nick De Donder](COREPO)
+
 ---
 
 ### Building the CoP from Scratch
