@@ -8,10 +8,10 @@ We can break up access levels for contributors into three broad categories.
 
 A CDISC employee or contractor will want to [join the CDISC GitHub organization](Support#joining-cdiscs-teams-at-github-and-zenhub). There are [specific workflows](workflows#internal-sw-dev) an internal developer can take advantage of.
 
-### Non-CDISC, but highly involved, volunteers
+### CDISC Collaborators (Non-CDISC, but highly involved, volunteers)
 
 For these people, the repository owner/admin can give them [outside collaborator](support#outside-collaborators) status on the repo. They can then work within the CDISC repo or their own cloned repos, [just as a CDISC employee would](workflows#internal-sw-dev).
 
-### Volunteers wanting to contribute on their own
+### CDISC Contributors (Non-CDISC, wanting to contribute on their own)
 
 Though not members of CDISC teams, these people will find GitHub issues they want to resolve, or they may have their own ideas they will want to conribute. There are [workflows](workflows#external-sw-dev) specific to external developers they can use.
